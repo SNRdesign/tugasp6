@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Variasi List</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+        h1, h2 {
+            margin-top: 30px;
+        }
+        .emoji::before {
+            margin-right: 6px;
+        }
+        .hardware::before { content: "🌟"; }
+        .input-device::before { content: "🎮"; }
+        .output-device::before { content: "🖥️"; }
+        .process::before { content: "⚙️"; }
+        .software::before { content: "💿"; }
+        .os::before { content: "🖥️"; }
+        .language::before { content: "💻"; }
+        .utility::before { content: "🛠️"; }
+
+        /* Extra symbols */
+        .circle-bullet { list-style-type: circle; }
+        .square-bullet { list-style-type: square; }
+        .disc-bullet { list-style-type: disc; }
+        .custom-bullet li::marker {
+            color: purple;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Variasi List</h1>
+
+<h2>Variasi 1</h2>
+<ol>
+    <li>Hardware
+        <ol type="A">
+            <li>Input Device
+                <ol type="i">
+                    <li>Mouse</li>
+                    <li>Keyboard</li>
+                    <li>Joystick</li>
+                </ol>
+            </li>
+            <li>Output Device
+                <ol type="i">
+                    <li>Monitor</li>
+                    <li>Printer</li>
+                    <li>Speaker</li>
+                </ol>
+            </li>
+            <li>Process
+                <ul>
+                    <li>Central Processing Unit</li>
+                </ul>
+            </li>
+        </ol>
+    </li>
+    <li>Software
+        <ol type="A">
+            <li>Operating System
+                <ul>
+                    <li>Windows</li>
+                    <li>Unix</li>
+                    <li>Linux</li>
+                </ul>
+            </li>
+            <li>Programming Language
+                <ol type="i">
+                    <li>Delphi</li>
+                    <li>Cobol</li>
+                    <li>RPG</li>
+                </ol>
+            </li>
+            <li>Utility Program</li>
+        </ol>
+    </li>
+</ol>
+
+<h2>Variasi 2</h2>
+<ul>
+    <li class="hardware emoji"><b>Hardware</b>
+        <ul>
+            <li class="input-device emoji">Input Device
+                <ul>
+                    <li>🖱️ Mouse</li>
+                    <li>⌨️ Keyboard</li>
+                    <li>🕹️ Joystick</li>
+                </ul>
+            </li>
+            <li class="output-device emoji">Output Device
+                <ul>
+                    <li>🖥️ Monitor</li>
+                    <li>🖨️ Printer</li>
+                    <li>🔊 Speaker</li>
+                </ul>
+            </li>
+            <li class="process emoji">Process: Central Processing Unit</li>
+        </ul>
+    </li>
+    <li class="software emoji"><b>Software</b>
+        <ul>
+            <li class="os emoji">Operating System
+                <ul>
+                    <li>🪟 Windows</li>
+                    <li>💻 Unix</li>
+                    <li>🐧 Linux</li>
+                </ul>
+            </li>
+            <li class="language emoji">Programming Language
+                <ul>
+                    <li>Delphi</li>
+                    <li>Cobol</li>
+                    <li>RPG</li>
+                </ul>
+            </li>
+            <li class="utility emoji"><b>Utility Program</b></li>
+        </ul>
+    </li>
+</ul>
+
+<h2>Variasi 3</h2>
+<p><i>(Centang hanya sebagai indikator — tidak ada CSS/JS.)</i></p>
+<ul style="list-style-type: square;">
+    <li><b>Hardware</b>
+        <ul style="list-style-type: circle;">
+            <li>Input Device
+                <ul style="list-style-type: disc;">
+                    <li>Mouse</li>
+                    <li>Keyboard</li>
+                    <li>Joystick</li>
+                </ul>
+            </li>
+            <li>Output Device
+                <ul>
+                    <li>Monitor</li>
+                    <li>Printer</li>
+                    <li>Speaker</li>
+                </ul>
+            </li>
+        </ul>
+    </li>
+</ul>
+
+<h2>Variasi 4</h2>
+<ul>
+    <li class="hardware emoji"><b>Hardware</b><br>
+        <span class="input-device emoji"><b>Input Device:</b> Mouse, Keyboard, Joystick</span><br>
+        <span class="output-device emoji"><b>Output Device:</b> Monitor, Printer, Speaker</span><br>
+        <span class="process emoji"><b>Process:</b> Central Processing Unit</span>
+    </li>
+    <li class="software emoji"><b>Software</b><br>
+        <span class="os emoji"><b>Operating System:</b> Windows, Unix, Linux</span><br>
+        <span class="language emoji"><b>Programming Language:</b> Delphi, Cobol, RPG</span><br>
+        <span class="utility emoji"><b>Utility Program</b></span>
+    </li>
+</ul>
+
+<h2>Variasi 5</h2>
+<ul>
+    <li>▼ <b>Hardware</b>
+        <ul>
+            <li>🎮 <b>Input Device</b>
+                <ul>
+                    <li>🔘 Mouse</li>
+                    <li>🔘 Keyboard</li>
+                    <li>🔘 Joystick</li>
+                </ul>
+            </li>
+            <li>🖥️ <b>Output Device</b>
+                <ul>
+                    <li>🔘 Monitor</li>
+                    <li>🔘 Printer</li>
+                    <li>🔘 Speaker</li>
+                </ul>
+            </li>
+            <li>⚙️ <b>Process</b> → <span style="color:red;">CPU</span></li>
+        </ul>
+    </li>
+    <li>🔴 <b>Software</b></li>
+</ul>
+
+<h2>Variasi 6</h2>
+<ol start="2">
+    <li>Hardware
+        <ol type="c">
+            <li>Process (CPU)</li>
+            <li>Output Device
+                <ol type="I">
+                    <li>Monitor</li>
+                    <li>Printer</li>
+                    <li>Speaker</li>
+                </ol>
+            </li>
+            <li>Input Device
+                <ol type="a">
+                    <li>Mouse</li>
+                    <li>Keyboard</li>
+                    <li>Joystick</li>
+                </ol>
+            </li>
+        </ol>
+    </li>
+    <li>Software
+        <ol type="a">
+            <li>Operating System (Windows, Unix, Linux)</li>
+            <li>Programming Language (Delphi, Cobol, RPG)</li>
+            <li>Utility Program</li>
+        </ol>
+    </li>
+</ol>
+
+</body>
+</html>
